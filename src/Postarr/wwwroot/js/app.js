@@ -3062,6 +3062,13 @@ function settingsHtml(s) {
         <input type="number" id="set-dbbackup-keep" min="1" max="365" value="${s.backup?.databaseBackupKeep ?? 14}" /></div>
       <div class="dbb-actions"><button type="button" class="btn-test" id="dbb-now">Back up now</button></div>
       <div id="dbb-list" class="dbb-list"><div class="hi-desc">Loading…</div></div>
+
+      <div class="dbb-head">Export for HolyArrs</div>
+      <div class="section-desc">Moving to the Postarr plugin for HolyArrs? This saves one file with the posters, backgrounds and season
+        posters you've chosen for your Plex titles, your badge settings and your auto collections, so the plugin can carry on from
+        where you are instead of starting again. It holds no keys or passwords. Put the file in the plugin's data folder, then use
+        Import from Postarr inside the plugin.</div>
+      <div class="dbb-actions"><a class="btn-test" href="/api/export/holyarrs" download="postarr-export.json" style="text-decoration:none">Export for HolyArrs</a></div>
     </div>
 
     <div class="settings-section">
